@@ -1,40 +1,5 @@
-#------------------------------------ Python 3.10 ------------------------------------
-
-sudo apt update
-sudo apt install software-properties-common -y
-sudo add-apt-repository ppa:deadsnakes/ppa -y
-sudo apt update
-sudo apt install python3.10 -y
-# ตรวจสอบการติดตั้งและ pip
-python3.10 --version
-python3.10 -m ensurepip --upgrade # ติดตั้ง pip ถ้ายังไม่มี [1, 3]
-
-
-
-
-
-#------------------------------------ Python 3.10 (.venv) ------------------------------------
-sudo apt update && sudo apt install -y python3.10-venv
-rm -rf .venv && python3.10 -m venv .venv && source .venv/bin/activate && pip install --upgrade pip 
-
-
-
-
-
-#------------------------------------ Pytorch ------------------------------------
-# ติดตั้งตัวหลัก (PyTorch + CUDA 11.8)
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118 --no-cache-dir
-
-# ติดตั้ง tqdm สำหรับ Progress Bar
-pip install tqdm nvidia-ml-py
-
-
-
-
-#------------------------------------ Pytorch 5050 ------------------------------------
-# ติดตั้งตัวหลัก (PyTorch + CUDA 11.8)
-pip install torch torchvision torchaudio  --no-cache-dir
-
-
-
-
+torch 
+torchvision 
+torchaudio  
+tqdm 
+nvidia-ml-py
